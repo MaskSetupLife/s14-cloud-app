@@ -138,3 +138,4 @@ s14-cloud-app/
 - Las credenciales (`SUPABASE_SERVICE_KEY`, `MONGODB_URI`, `B2_APPLICATION_KEY`) viven solo en variables de entorno del servidor, nunca en el frontend ni en el repositorio.
 - `RLS` (Row Level Security) está habilitado en la tabla `productos` de Supabase.
 # s14-cloud-app
+# s14-cloud-app
