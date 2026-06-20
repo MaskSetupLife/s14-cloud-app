@@ -139,3 +139,4 @@ s14-cloud-app/
 - `RLS` (Row Level Security) está habilitado en la tabla `productos` de Supabase.
 # s14-cloud-app
 # s14-cloud-app
+# s14-cloud-app
